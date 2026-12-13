@@ -1,0 +1,47 @@
+@keyframes finalBeat {
+    0% { transform: scale(1.22) rotate(-2deg); filter: brightness(1.35); }
+    45% { transform: scale(0.95) rotate(1.5deg); }
+    100% { transform: scale(1) rotate(0deg); filter: brightness(1); }
+  }
+  
+  @keyframes ringSpin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+  }
+  
+  @keyframes shockwave {
+    0% { transform: scale(0.88); opacity: 0.85; }
+    100% { transform: scale(1.35); opacity: 0; }
+  }
+  
+  @keyframes scriptPop {
+    0% { opacity: 0; transform: translateY(22px) scale(0.9) rotate(-3deg); }
+    70% { opacity: 1; transform: translateY(-4px) scale(1.03) rotate(1deg); }
+    100% { opacity: 1; transform: translateY(0) scale(1) rotate(-1.5deg); }
+  }
+  
+  @keyframes yearReveal {
+    0% { opacity: 0; transform: scale(0.65) translateY(18px); filter: blur(6px); }
+    65% { opacity: 1; transform: scale(1.06) translateY(-3px); filter: blur(0); }
+    100% { opacity: 1; transform: scale(1) translateY(0); filter: blur(0); }
+  }
+  
+  @keyframes goldShimmer {
+    0% { background-position: -200% center; }
+    100% { background-position: 200% center; }
+  }
+  
+  @keyframes floatSlow {
+    0%, 100% { transform: translateY(0px); }
+    50% { transform: translateY(-6px); }
+  }
+  
+  @keyframes sparkleTwinkle {
+    0%, 100% { opacity: 0.15; transform: scale(0.5) rotate(0deg); }
+    50% { opacity: 1; transform: scale(1.25) rotate(45deg); }
+  }
+  
+  @keyframes fromFadeUp {
+    0% { opacity: 0; transform: translateY(14px) scale(0.94); }
+    100% { opacity: 1; transform: translateY(0) scale(1); }
+  }
