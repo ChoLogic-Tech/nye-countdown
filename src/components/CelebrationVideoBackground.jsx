@@ -31,7 +31,7 @@ export default function CelebrationVideoBackground({
     >
       <video
         ref={videoRef}
-        src={src}
+        src={BACKGROUND_CONFIG.celebrationVideoUrl}
         muted
         loop
         playsInline
