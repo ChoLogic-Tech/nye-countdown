@@ -1,9 +1,8 @@
 import { useState, useEffect, useRef, useCallback } from 'react';
 import { Sparkles, Clock } from 'lucide-react';
-import { YT_ID, BACKGROUND_CONFIG, BANNER } from './config/countdownConfig';
+import { BACKGROUND_CONFIG, BANNER } from './config/countdownConfig';
 import { getManilaParts, getManilaNewYearTs } from './utils/manilaTime';
 import useFireworkSound from './hooks/useFireworkSound';
-import CelebrationYouTubeAudio from './components/CelebrationYouTubeAudio';
 import FireworksCanvas from './components/FireworksCanvas';
 import CountdownUnit from './components/CountdownUnit';
 import FinalSecondsCountdown from './components/FinalSecondsCountdown';
@@ -85,7 +84,6 @@ export default function App() {
 
   return (
     <div className="relative min-h-screen w-full overflow-x-hidden bg-[#060D1A] text-[#FFFDF7] selection:bg-cyan-300 selection:text-slate-950 flex flex-col justify-between">
-      <CelebrationYouTubeAudio videoId={YT_ID} shouldPlay={isCelebrating} soundEnabled={soundEnabled} />
 
       {/* 1. Base photo background */}
       <div

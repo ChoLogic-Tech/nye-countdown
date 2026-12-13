@@ -1,5 +1,4 @@
 import fireworksVideo from '../assets/fireworks.mp4';
-export const YT_ID = '0E4haJHYUJw';
 export const MAX_PARTICLES = 180;
 export const PALETTE = ['#22D3EE', '#00F5D4', '#FDE68A', '#FBBF24', '#FFFFFF', '#FB7185', '#38BDF8'];
 
